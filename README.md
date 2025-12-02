@@ -1,0 +1,19 @@
+**Instructions to run**
+
+**Initialize uv for project:**
+
+```bash   
+uv init   
+```
+
+**Install Dependencies:**
+
+```bash   
+uv add langchain langchain-openai python-dotenv 
+```
+
+**Execution:**
+
+```bash   
+uv run validate_images.py   
+```

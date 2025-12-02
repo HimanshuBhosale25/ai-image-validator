@@ -1,0 +1,10 @@
+VALIDATION RULES:
+
+Brand: Nike Swoosh Logo
+Required Elements:
+- Nike swoosh symbol must be present
+- Logo should be clear and recognizable
+- Should NOT be Adidas, Puma, or other sports brands
+- Can be on any background color
+
+Pass Criteria: Nike logo present and no other brand logos

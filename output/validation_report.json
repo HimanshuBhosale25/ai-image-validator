@@ -1,0 +1,145 @@
+{
+  "rules_used": "VALIDATION RULES:\n\nBrand: Nike Swoosh Logo\nRequired Elements:\n- Nike swoosh symbol must be present\n- Logo should be clear and recognizable\n- Should NOT be Adidas, Puma, or other sports brands\n- Can be on any background color\n\nPass Criteria: Nike logo present and no other brand logos",
+  "total_images": 5,
+  "summary": {
+    "passed": 3,
+    "failed": 2,
+    "partial": 0
+  },
+  "results": [
+    {
+      "validation": {
+        "status": "PASS",
+        "score": "3/3 rules met",
+        "details": {
+          "nike_swoosh_present": true,
+          "logo_clear_and_recognizable": true,
+          "no_other_brand_logos": true
+        },
+        "reasoning": "The image contains a clear and recognizable Nike swoosh logo with no other brand logos present."
+      },
+      "summary": "The image shows the Nike logo with the swoosh symbol and the word 'NIKE' in bold letters.",
+      "extracted_data": {
+        "text_content": [
+          "NIKE"
+        ],
+        "detected_objects": [
+          "Nike swoosh logo"
+        ],
+        "colors": [
+          "black",
+          "white"
+        ],
+        "any_other_relevant_data": "The logo is centered on a white background."
+      },
+      "image_name": "test_1.png"
+    },
+    {
+      "validation": {
+        "status": "PASS",
+        "score": "3/3 rules met",
+        "details": {
+          "nike_swoosh_present": true,
+          "logo_clear_and_recognizable": true,
+          "no_other_brand_logos": true
+        },
+        "reasoning": "The image contains a clear and recognizable Nike swoosh logo with no other brand logos present."
+      },
+      "summary": "The image shows a stylized Nike logo with a colorful design.",
+      "extracted_data": {
+        "text_content": [
+          "NIKE"
+        ],
+        "detected_objects": [
+          "Nike swoosh logo"
+        ],
+        "colors": [
+          "pink",
+          "blue",
+          "yellow",
+          "black"
+        ],
+        "any_other_relevant_data": "The logo has a vibrant, multicolored design with a gradient effect."
+      },
+      "image_name": "test_2.webp"
+    },
+    {
+      "validation": {
+        "status": "PASS",
+        "score": "3/3 rules met",
+        "details": {
+          "nike_swoosh_present": true,
+          "logo_clear_and_recognizable": true,
+          "no_other_brand_logos": true
+        },
+        "reasoning": "The image contains a clear and recognizable Nike swoosh logo with no other brand logos present."
+      },
+      "summary": "The image shows a clear Nike swoosh logo on a textured dark background.",
+      "extracted_data": {
+        "text_content": [],
+        "detected_objects": [
+          "Nike swoosh logo"
+        ],
+        "colors": [
+          "dark gray",
+          "white"
+        ],
+        "any_other_relevant_data": "The background has a textured, possibly metallic appearance."
+      },
+      "image_name": "test_3.jpg"
+    },
+    {
+      "validation": {
+        "status": "FAIL",
+        "score": "0/3 rules met",
+        "details": {
+          "nike_swoosh_present": false,
+          "logo_clear_and_recognizable": true,
+          "no_other_brand_logos": false
+        },
+        "reasoning": "The image shows the Adidas logo, not the Nike swoosh. Therefore, it fails the validation as it does not meet the requirement of having the Nike logo and contains another brand logo."
+      },
+      "summary": "The image displays the Adidas logo, which consists of three diagonal stripes and the word 'adidas' below it.",
+      "extracted_data": {
+        "text_content": [
+          "adidas"
+        ],
+        "detected_objects": [
+          "Adidas logo"
+        ],
+        "colors": [
+          "black",
+          "white"
+        ],
+        "any_other_relevant_data": "The logo is centered on a white background."
+      },
+      "image_name": "test_4.png"
+    },
+    {
+      "validation": {
+        "status": "FAIL",
+        "score": "0/2 rules met",
+        "details": {
+          "nike_swoosh_present": false,
+          "no_other_brand_logos": false
+        },
+        "reasoning": "The image contains the Adidas logo, not the Nike swoosh. Therefore, it fails both rules: the Nike swoosh is not present, and another brand logo is present."
+      },
+      "summary": "The image shows the Adidas logo with the trefoil design.",
+      "extracted_data": {
+        "text_content": [
+          "adidas"
+        ],
+        "detected_objects": [
+          "Adidas logo"
+        ],
+        "colors": [
+          "black",
+          "white"
+        ],
+        "any_other_relevant_data": "The logo is centered on a white background."
+      },
+      "image_name": "test_5.jpg"
+    }
+  ]
+}
